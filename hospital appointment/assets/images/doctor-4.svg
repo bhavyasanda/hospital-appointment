@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7eafb"/>
+      <stop offset="100%" stop-color="#c2d9f0"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eaf2fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="400" fill="url(#bg)"/>
+  <ellipse cx="160" cy="420" rx="170" ry="90" fill="#b7d3eb" opacity="0.5"/>
+  <path d="M60 400 C60 300 95 270 135 258 L160 292 L185 258 C225 270 260 300 260 400 Z" fill="url(#coat)" stroke="#d3e3f5" stroke-width="2"/>
+  <path d="M135 258 L160 305 L185 258 L175 252 L160 275 L145 252 Z" fill="#3f86c9"/>
+  <path d="M142 240 L142 265 C142 275 178 275 178 265 L178 240 Z" fill="#8d5e45"/>
+  <ellipse cx="160" cy="186" rx="58" ry="68" fill="#9a6a50"/>
+  <path d="M102 180 C100 130 125 102 162 100 C208 98 224 138 218 185 C210 160 198 150 184 145 C165 158 138 156 120 148 C110 160 104 170 102 180 Z" fill="#1f1f24"/>
+  <ellipse cx="142" cy="192" rx="4.5" ry="5" fill="#1f2a33"/>
+  <ellipse cx="178" cy="192" rx="4.5" ry="5" fill="#1f2a33"/>
+  <circle cx="143.5" cy="190.5" r="1.5" fill="#fff"/>
+  <circle cx="179.5" cy="190.5" r="1.5" fill="#fff"/>
+  <path d="M130 178 Q142 171 152 176" fill="none" stroke="#3b2a22" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M168 176 Q178 171 190 178" fill="none" stroke="#3b2a22" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M157 192 Q152 208 160 212 Q168 208 163 192" fill="none" stroke="#7a5240" stroke-width="2" stroke-linecap="round"/>
+  <path d="M145 228 Q160 237 175 228" fill="none" stroke="#6d4638" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M132 240 Q160 252 188 240" fill="none" stroke="#2a2a2f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M120 300 C120 340 140 355 160 355 C180 355 200 340 200 300" fill="none" stroke="#7a9cc2" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="160" cy="358" r="10" fill="#e8f2fc" stroke="#7a9cc2" stroke-width="3"/>
+  <circle cx="160" cy="358" r="4" fill="#9fc2e8"/>
+</svg>

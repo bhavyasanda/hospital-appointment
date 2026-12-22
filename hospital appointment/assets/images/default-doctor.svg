@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dceefe"/>
+      <stop offset="100%" stop-color="#c5dcf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="400" fill="url(#bg)"/>
+  <ellipse cx="160" cy="420" rx="170" ry="90" fill="#b9d5ef" opacity="0.5"/>
+  <circle cx="160" cy="170" r="58" fill="#e6f1fb" stroke="#cfe2f5" stroke-width="2"/>
+  <path d="M132 176c0-16 12-28 28-28s28 12 28 28" fill="none" stroke="#8fb3da" stroke-width="2"/>
+  <circle cx="146" cy="168" r="4" fill="#8fb3da"/>
+  <circle cx="174" cy="168" r="4" fill="#8fb3da"/>
+  <path d="M150 190c6 5 14 5 20 0" fill="none" stroke="#8fb3da" stroke-width="2" stroke-linecap="round"/>
+  <path d="M70 400c0-90 40-130 90-145l0 0 0 0c50 15 90 55 90 145" fill="#f2f8ff" stroke="#d3e3f5" stroke-width="2"/>
+  <text x="160" y="350" font-family="Arial, sans-serif" font-size="16" fill="#6f93b8" text-anchor="middle">Doctor</text>
+</svg>
